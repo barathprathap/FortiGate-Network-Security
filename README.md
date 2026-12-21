@@ -14,7 +14,7 @@ This project demonstrates a virtual network security lab built using VMware Work
 ## Network Architecture
 
 The lab contains three network zones:
-
+![FortiGate Network Topology](network-topology.png)
 - **WAN:** Internet connectivity.
 - **LAN:** Internal Windows 10 network.
 - **DMZ:** Separate Kali Linux network.
