@@ -46,7 +46,6 @@ FortiGate controls communication between these network zones.
 ## Project Screenshots
 
 Screenshots of the firewall configuration, security profiles, and practical tests are available in the `screenshots` folder.
-## Project Screenshots
 
 ### 1. FortiGate Dashboard
 ![FortiGate Dashboard](screenshots/01_FortiGate_Dashboard.png)
