@@ -46,6 +46,49 @@ FortiGate controls communication between these network zones.
 ## Project Screenshots
 
 Screenshots of the firewall configuration, security profiles, and practical tests are available in the `screenshots` folder.
+## Project Screenshots
+
+### 1. FortiGate Dashboard
+![FortiGate Dashboard](screenshots/01_FortiGate_Dashboard.png)
+
+### 2. Network Interfaces
+![Network Interfaces](screenshots/02_Network_Interfaces.png)
+
+### 3. Firewall Policies
+![Firewall Policies](screenshots/03_Firewall_Policies.png)
+
+### 4. Web Filter Profile
+![Web Filter Profile](screenshots/04_Web_Filter_Profile.png)
+
+### 5. Web Filter Block Test
+![Web Filter Block Test](screenshots/05_Web_Filter_Block_Test.png)
+
+### 6. Application Control Profile
+![Application Control Profile](screenshots/06_Application_Control_Profile.png)
+
+### 7. Application Control Logs
+![Application Control Logs](screenshots/07_Application_Control_Logs.png)
+
+### 8. IPS Profile
+![IPS Profile](screenshots/08_IPS_Profile.png)
+
+### 9. Antivirus Profile
+![Antivirus Profile](screenshots/09_Antivirus_Profile.png)
+
+### 10. SSL Inspection Profile
+![SSL Inspection Profile](screenshots/10_SSL_Inspection_Profile.png)
+
+### 11. EICAR Antivirus Block Test
+![EICAR Antivirus Block Test](screenshots/11_EICAR_Antivirus_Block_Test.png)
+
+### 12. Antivirus Security Logs
+![Antivirus Security Logs](screenshots/12_Antivirus_Security_Logs.png)
+
+### 13. DMZ to LAN Deny Logs
+![DMZ to LAN Deny Logs](screenshots/13_DMZ_to_LAN_Deny_Logs.png)
+
+### 14. Network Topology
+![Network Topology](screenshots/14_Network_Topology_Interfaces.png)
 
 ## Presentation
 
